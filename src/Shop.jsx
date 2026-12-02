@@ -13,7 +13,7 @@ export default function Shop() {
       .then(function (res) { return res.json(); })
       .then(function (data) { setBook(data); })
       .catch(function () { setNote("The server is not answering."); });
-  }, [])
+  }, []);
 
   function send(method) {
     const body = { name: name };
