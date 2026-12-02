@@ -1,0 +1,124 @@
+:root {
+  --header: #5b7fa9;
+  --accent: #5b7fa9;
+  --money: steelblue;
+  --page: #edf0f5;
+  --card: #ffffff;
+  --text: #4a5260;
+  --muted: #8b93a1;
+  --line: #d9dee7;
+  --error: #b4545c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+}
+
+.header {
+  background: var(--header);
+  padding: 22px 16px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.wrap {
+  max-width: 660px;
+  margin: 28px auto 40px;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(60, 80, 110, 0.08);
+}
+
+.card input {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 15px;
+  color: var(--text);
+  outline: none;
+}
+
+.card input:focus { border-color: var(--accent); }
+.card input::placeholder { color: var(--muted); }
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover { filter: brightness(1.06); }
+
+.row-buttons { display: flex; gap: 10px; margin-top: 10px; }
+
+.btn.ghost {
+  background: #fff;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+}
+
+.note {
+  min-height: 22px;
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--error);
+}
+
+.title { margin: 0 0 8px; font-size: 16px; font-weight: 700; }
+
+.empty { text-align: center; color: var(--muted); margin: 10px 0 4px; }
+
+.sales { list-style: none; margin: 0; padding: 0; }
+
+.sales li {
+  display: flex;
+  align-items: center;
+  padding: 11px 2px;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.sales li:last-child { border-bottom: 0; }
+.sales .who { flex: 1; font-weight: 600; }
+.sales .tins { color: var(--muted); font-size: 14px; margin-right: 18px; }
+.sales .cost { font-weight: 600; min-width: 60px; text-align: right; }
+
+.money {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--money);
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.roll { text-align: center; color: var(--muted); font-size: 14px; }
