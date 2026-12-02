@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const URL = "http://127.0.0.1:3000/sales";
+const URL = "/sales";
 
 export default function Shop() {
   const [book, setBook] = useState(null);
